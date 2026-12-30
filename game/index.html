@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <link rel="icon" href="data:," />
+    <title>Monster Escape</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body data-mode="menu">
+    <header>
+      <div class="pill">
+        <svg viewBox="0 0 24 24" fill="#ffce29">
+          <path
+            d="M6 2h12v2h5v3q0 6-7 7l-3 2v3h4v3H7v-3h4v-3l-3-2Q1 13 1 7V4h5zm0 4H3q0 4 4 5zm12 0-1 5q4-1 4-5z"
+          /></svg
+        ><span id="label">BEST</span><b id="score">0</b>
+      </div>
+      <div class="pill"><i></i><b id="money">0</b></div>
+      <div class="space"></div>
+      <button id="fullscreen" hidden aria-label="Enter fullscreen">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.3"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <path id="corners" />
+        </svg>
+      </button>
+      <button id="sound" aria-label="Mute">
+        <svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M2 8h4l6-5v18l-6-5H2z" />
+          <path
+            id="waves"
+            d="M15 8q4 4 0 8M18 5q7 7 0 14"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+          />
+        </svg>
+      </button>
+      <button id="pause" aria-label="Pause">
+        <svg viewBox="0 0 24 24" fill="white">
+          <path d="M5 4h5v16H5zm9 0h5v16h-5z" />
+        </svg>
+      </button>
+    </header>
+    <div id="timers"></div>
+    <main>
+      <h1 aria-label="Monster Escape">
+        <span data-name="MONSTER">MONSTER</span
+        ><span data-name="ESCAPE">ESCAPE</span>
+      </h1>
+      <div class="actions">
+        <button id="play"><em></em>PLAY</button>
+        <div class="keys">
+          <kbd>←</kbd><kbd>→</kbd> Move <kbd>↑</kbd> Jump <kbd>↓</kbd> Slide
+        </div>
+        <div class="swipe">Swipe to move, jump &amp; slide</div>
+      </div>
+    </main>
+    <section>
+      <article>
+        <h2></h2>
+        <div id="results"></div>
+        <button id="again"></button><button id="home">Main menu</button>
+      </article>
+    </section>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
